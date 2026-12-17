@@ -1,4 +1,4 @@
-# practica-1 - Control de versiones con Git
+# practica-1 - Control de versiones con Git - vamos a ganar AyD 1
 
 
 
