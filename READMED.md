@@ -1,4 +1,4 @@
-# practica-1
+# practica-1 - Control de versiones con Git
 
 
 
@@ -11,3 +11,4 @@ B debe ver los cambios con merge.
 
 Escenario 3:
 A Cambio remoto
+
